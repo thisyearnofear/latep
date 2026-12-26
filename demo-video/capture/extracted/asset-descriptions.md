@@ -2,7 +2,7 @@
 
 Seven WebM screen-captures recorded via Playwright against the live Latep app running on `http://localhost:5173`. All 1920×1080 at 2× device pixel ratio. These are the primary "live product" assets — the video composites them in as-is for the app-showing beats, with HyperFrames-authored overlay cards for titles, explanations, and the elided wallet-signing moments.
 
-Source location: `/Users/udingethe/Dev/latep/e2e/demo-footage/<segment-folder>/video.webm`
+Source location: `/Users/udingethe/Dev/products/latep/e2e/demo-footage/<segment-folder>/video.webm`
 
 ## Clips
 
